@@ -130,7 +130,7 @@ The `linkita` theme is included as a git submodule. To customize:
 ## Deployment
 
 The site is deployed using statichost. Configuration is in `statichost.yml`. The deployment process:
-1. Push changes to git repository (GitHub/Codeberg)
+1. Push changes to git repository
 2. Statichost automatically builds and deploys
 
 ## Troubleshooting
@@ -166,7 +166,7 @@ zola check --skip-external-links
 
 ### Other
 - [Zola Documentation](https://www.getzola.org/documentation/getting-started/overview/)
-- [Tera Template Engine Documentation](https://keats.github.io/tera/docs/)
+- [Tera Template Engine Documentation](https://keats.github.io/tera/)
 - [Markdown pulldown-cmark guide](https://pulldown-cmark.github.io/pulldown-cmark/specs.html)
 - [Linkita Theme](https://salif.github.io/linkita/about/)
 - [Justfile Manual](https://just.systems/man/en/)

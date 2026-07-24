@@ -66,8 +66,8 @@ email = "mail@salif.eu"
 url = "https://salif.eu"
 social = [
 	{ name = "bluesky", url = "https://bsky.app/profile/did:plc:eirne2vlczwdejeegserrfyr" },
+	{ name = "tangled", url = "https://tangled.org/yen.salif.eu" },
 	{ name = "github", url = "https://github.com/salif" },
-	{ name = "codeberg", url = "https://codeberg.org/salif" },
 	{ name = "element", url = "https://matrix.to/#/@salif:mozilla.org" },
 ]
 
@@ -94,10 +94,6 @@ first_name = "Salif"
 last_name = "Mehmed"
 username = "salif"
 gender = "male"
-
-[extra.profiles.salif.open_graph.fediverse_creator]
-handle = "yen"
-domain = "app.wafrn.net"
 
 [extra.languages.en]
 locale = "en_US"

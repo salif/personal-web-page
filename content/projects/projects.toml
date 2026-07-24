@@ -4,7 +4,6 @@ desc = "A clean and elegant blog theme for Zola"
 tags = ["Zola"]
 links = [
 	{ name = "web page", url = "https://salif.github.io/linkita/" },
-	{ name = "on codeberg", url = "https://codeberg.org/salif/linkita" },
 	{ name = "on github", url = "https://github.com/salif/linkita" },
 ]
 [project.languages.bg]
@@ -29,7 +28,6 @@ desc = "A Zola theme inspired from Toucan"
 tags = ["Zola"]
 links = [
 	{ name = "web page", url = "https://salif.github.io/zola-themes-collection/demo/tukan/" },
-	{ name = "on codeberg", url = "https://codeberg.org/salif/tukan" },
 	{ name = "on github", url = "https://github.com/salif/tukan" },
 ]
 [project.languages.bg]
@@ -42,7 +40,6 @@ desc = "Translations of the Complete Globasa Grammar"
 tags = ["Language"]
 links = [
     { name = "web page", url = "https://salif.github.io/gramati-fe-globasa/" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/gramati-fe-globasa" },
     { name = "on github", url = "https://github.com/salif/gramati-fe-globasa" },
 ]
 [project.languages.bg]
@@ -67,7 +64,6 @@ desc = "Experimental Globasa translator"
 tags = ["Language"]
 links = [
 	{ name = "web page", url = "https://salif.github.io/globasa-jaribas/" },
-	{ name = "on codeberg", url = "https://codeberg.org/salif/globasa-jaribas" },
 	{ name = "on github", url = "https://github.com/salif/globasa-jaribas" },
 ]
 [project.languages.bg]
@@ -79,7 +75,6 @@ name = "globasa-rechnik"
 desc = "Unofficial Globasa - Bulgarian dictionary"
 tags = ["Language"]
 links = [
-	{ name = "on codeberg", url = "https://codeberg.org/salif/globasa-rechnik" },
 	{ name = "web page", url = "https://salif.github.io/globasa-xwexi-pages/05.max-resurso.dict.default.bul.html" },
 ]
 [project.languages.bg]
@@ -93,7 +88,6 @@ tags = ["Language"]
 links = [
 	{ name = "web page", url = "https://salif.github.io/alfabetoj/" },
     { name = "on github", url = "https://github.com/salif/alfabetoj" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/alfabetoj" },
 ]
 [project.languages.bg]
 tags = ["Език"]
@@ -105,7 +99,6 @@ desc = "Morse Code Translator written in Gleam"
 tags = ["Gleam"]
 links = [
 	{ name = "web page", url = "https://salif.github.io/morse-code-translator/" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/morse-code-translator" },
 	{ name = "on github", url = "https://github.com/salif/morse-code-translator" },
 ]
 [project.languages.bg]
@@ -117,7 +110,6 @@ desc = "Zenity GUI dialogs Gleam wrapper"
 tags = ["Gleam"]
 links = [
 	{ name = "on hex.pm", url = "https://hex.pm/packages/gu" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/gu" },
 	{ name = "on github", url = "https://github.com/salif/gu" },
 ]
 [project.languages.bg]
@@ -128,7 +120,6 @@ name = "nemo_gleam"
 desc = "Graphical user interface for Gleam development"
 tags = ["Gleam"]
 links = [
-	{ name = "on codeberg", url = "https://codeberg.org/salif/nemo_gleam" },
 	{ name = "on github", url = "https://github.com/salif/nemo_gleam" },
 ]
 [project.languages.bg]
@@ -140,7 +131,6 @@ desc = "Build multilingual Gleam applications"
 tags = ["Gleam"]
 links = [
     { name = "on hex.pm", url = "https://hex.pm/packages/aham" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/aham" },
     { name = "on github", url = "https://github.com/salif/aham" },
 ]
 [project.languages.bg]
@@ -163,7 +153,6 @@ desc = "A simple folder synchronization tool"
 tags = ["Java"]
 links = [
     { name = "on github", url = "https://github.com/salif/sinhrz" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/sinhrz" },
 ]
 [project.languages.bg]
 tags = ["Джава"]
@@ -187,7 +176,6 @@ desc = "My dotfiles"
 tags = ["Linux"]
 links = [
 	{ name = "web page", url = "https://salif.github.io/dotfiles" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/dotfiles" },
     { name = "on github", url = "https://github.com/salif/dotfiles" },
 ]
 [project.languages.bg]
@@ -211,7 +199,6 @@ desc = "Esperanto (Colemak) keyboard layout"
 tags = ["Keyboard Layouts"]
 links = [
 	{ name = "web page", url = "https://salif.github.io/colemak-eo/" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/colemak-eo" },
     { name = "on github", url = "https://github.com/salif/colemak-eo" },
 ]
 [project.languages.bg]
@@ -224,7 +211,6 @@ desc = "Bulgarian (Colemak) keyboard layout"
 tags = ["Keyboard Layouts"]
 links = [
 	{ name = "web page", url = "https://salif.github.io/colemak-bg/" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/colemak-bg" },
     { name = "on github", url = "https://github.com/salif/colemak-bg" },
 ]
 [project.languages.bg]
@@ -237,7 +223,6 @@ desc = "Turkish (Colemak) keyboard layout"
 tags = ["Keyboard Layouts"]
 links = [
 	{ name = "web page", url = "https://salif.github.io/colemak-tr/" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/colemak-tr" },
     { name = "on github", url = "https://github.com/salif/colemak-tr" },
 ]
 [project.languages.bg]
@@ -250,7 +235,6 @@ desc = "Esperanto (Shavian) keyboard layout"
 tags = ["Keyboard Layouts"]
 links = [
 	{ name = "web page", url = "https://salif.github.io/shaw-eo/" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/shaw-eo" },
     { name = "on github", url = "https://github.com/salif/shaw-eo" },
 ]
 [project.languages.bg]
@@ -264,7 +248,6 @@ tags = ["Inactive"]
 links = [
 	{ name = "web page", url = "https://salif.github.io/tok-bul-dict/" },
     { name = "on github", url = "https://github.com/salif/tok-bul-dict" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/tok-bul-dict" },
 ]
 [project.languages.bg]
 tags = ["Неактивни"]
@@ -287,7 +270,6 @@ desc = "Question and answer (Q&A) site"
 tags = ["Inactive"]
 links = [
     { name = "on github", url = "https://github.com/salif/QA" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/QA" },
 ]
 [project.languages.bg]
 tags = ["Неактивни"]
@@ -299,7 +281,6 @@ desc = "Library and cli tool for password hashing"
 tags = ["Inactive"]
 links = [
     { name = "on github", url = "https://github.com/salif/hasher" },
-    { name = "on codeberg", url = "https://codeberg.org/salif/hasher" },
 ]
 [project.languages.bg]
 tags = ["Неактивни"]
@@ -322,7 +303,6 @@ desc = "Hide a secret text message inside a text message"
 tags = ["Inactive"]
 links = [
 	{ name = "on npmjs", url = "https://www.npmjs.com/package/@salifm/hide-text" },
-	{ name = "on codeberg", url = "https://codeberg.org/salif/hide-text" },
 	{ name = "on github", url = "https://github.com/salif/hide-text" },
 ]
 [project.languages.bg]
@@ -335,7 +315,6 @@ desc = "PHP/SQLite chat design"
 tags = ["Inactive"]
 links = [
 	{ name = "on github", url = "https://github.com/salif/chat" },
-	{ name = "on codeberg", url = "https://codeberg.org/salif/chat" },
 ]
 [project.languages.bg]
 tags = ["Неактивни"]
@@ -347,7 +326,6 @@ desc = "Tasks from Rosetta Code implemented in Ballerina"
 tags = ["Inactive"]
 links = [
 	{ name = "on github", url = "https://github.com/salif/ballerina-rosettacode" },
-	{ name = "on codeberg", url = "https://codeberg.org/salif/ballerina-rosettacode" },
 ]
 [project.languages.bg]
 tags = ["Неактивни"]
@@ -403,7 +381,6 @@ name = "colemak-ru"
 desc = "Russian (Colemak) keyboard layout"
 tags = ["Archived"]
 links = [
-	{ name = "on codeberg", url = "https://codeberg.org/salif/colemak-ru" },
 	{ name = "on github", url = "https://github.com/salif/colemak-ru" },
 ]
 [project.languages.bg]
@@ -415,7 +392,6 @@ name = "glance_printer_bal"
 desc = "Turn glance AST into a Ballerina source code"
 tags = ["Concept"]
 links = [
-	{ name = "on codeberg", url = "https://codeberg.org/salif/glance_printer_bal" },
 	{ name = "on github", url = "https://github.com/salif/glance_printer_bal" },
 ]
 [project.languages.bg]
