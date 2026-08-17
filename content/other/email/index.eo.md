@@ -12,7 +12,7 @@ Vi povas skribi al mi en la angla aŭ bulgara lingvo per retpoŝto aŭ Matrix.
 
 - $\texttt{mail}\texttt{@}\texttt{salif.eu}$
 
-{{ my_public_key(summary="publika ŝlosilo por ĉifrado") }}
+{{<my_public_key summary="publika ŝlosilo por ĉifrado" />}}
 
 ## Matrix/Element
 

@@ -1,6 +1,10 @@
+{% component my_public_key(summary: string) %}
+
 <details>
 <summary class="select-none cursor-pointer py-0.5 lg:py-1 pl-3.5">{{ summary }}</summary>
-<pre><code>-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+```
+-----BEGIN PGP PUBLIC KEY BLOCK-----
 
 mQINBGAAQQABEAC1cT3BPpENo+BZG8e9qQ4nPF5FoTOSyzvB4NAYGe4FvhtWTyNQ
 UKD9o7qGJO9qYOZ81fhL2vo0g2PA6Vj+7vXBg2Vb6WBI4cfdFHRqrdEEa5KF9Ftd
@@ -52,5 +56,8 @@ T6dVAolVNiIwQpkCKE11k0v84IYnsckKvjMKLO5w4uM4UcKKNDo6GTzdCqDCf1N7
 dbovEGj31N6aFg==
 =fQoB
 -----END PGP PUBLIC KEY BLOCK-----
-</code></pre>
+```
+
 </details>
+
+{% endcomponent %}

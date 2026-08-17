@@ -12,7 +12,7 @@ Bana e-posta veya Matrix aracılığıyla İngilizce veya Bulgarca yazabilirsini
 
 - $\texttt{mail}\texttt{@}\texttt{salif.eu}$
 
-{{ my_public_key(summary="genel anahtar") }}
+{{<my_public_key summary="genel anahtar" />}}
 
 ## Matrix/Element
 

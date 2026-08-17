@@ -12,7 +12,7 @@ extra:
 
 - $\texttt{mail}\texttt{@}\texttt{salif.eu}$
 
-{{ my_public_key(summary="публичен ключ") }}
+{{<my_public_key summary="публичен ключ" />}}
 
 ## Matrix/Element
 

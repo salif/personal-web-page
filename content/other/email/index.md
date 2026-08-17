@@ -12,7 +12,7 @@ You can write to me in English or Bulgarian language by e-mail or Matrix.
 
 - $\texttt{mail}\texttt{@}\texttt{salif.eu}$
 
-{{ my_public_key(summary="see my public key") }}
+{{<my_public_key summary="see my public key" />}}
 
 ## Matrix/Element
 

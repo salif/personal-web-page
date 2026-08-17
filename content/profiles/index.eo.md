@@ -4,4 +4,4 @@ description: Listo de miaj profiloj
 weight: 3
 ---
 
-{{ my_profiles() }}
+{{<my_profiles />}}

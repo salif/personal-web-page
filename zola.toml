@@ -40,7 +40,10 @@ mermaid = false
 comment = false
 relative_urls = true
 menu_i18n = true
-page_info = [{ when="date" }, { when="reading_time" }]
+page_info = [
+	{ when="date" },
+	{ when="reading_time" },
+]
 page_info_on_paginator = []
 header_buttons = ["home_button", "theme_select", "search_button", "translations_select"]
 invert_page_navigation = false
@@ -89,27 +92,17 @@ bio = "Web siteme hoş geldiniz"
 url = "https://salif.eu/tr/"
 avatar_alt = "Avatarım: Linux pengueni seni izliyor... parlayan gözleriyle!"
 
-[extra.profiles.salif.open_graph]
-first_name = "Salif"
-last_name = "Mehmed"
-username = "salif"
-gender = "male"
-
 [extra.languages.en]
 locale = "en_US"
-date_format = "%x"
 
 [extra.languages.bg]
 locale = "bg_BG"
-date_format = "%x"
 
 [extra.languages.eo]
 locale = "eo"
-date_format = "%x"
 
 [extra.languages.tr]
 locale = "tr_TR"
-date_format = "%x"
 
 [extra.footer]
 since = 2024
