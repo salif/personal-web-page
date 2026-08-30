@@ -7,25 +7,25 @@ minify_html = false
 
 #[languages.en]
 title = "Salif's site"
-description = "My name is Salif Mehmed and this is my personal website. See a list of my coding projects and social profiles and how to contact me"
+description = "My name is Salif Mehmed and this is my personal website. See a list of my coding projects and social profiles."
 generate_feeds = false
 build_search_index = true
 
 [languages.bg]
 title = "Сайтът на Салиф"
-description = "Казвам се Салиф Мехмед и това е моят личен уебсайт. Вижте списък на моите проекти, социални профили и как да се свържете с мен"
+description = "Казвам се Салиф Мехмед и това е моят личен уебсайт. Вижте списък на моите проекти и социални профили."
 generate_feeds = false
 build_search_index = false
 
 [languages.eo]
 title = "La retejo de Salif"
-description = "Mi nomiĝas Salif Mehmed kaj ĉi tio estas mia persona retejo. Vidu liston de miaj kodaj projektoj kaj sociaj profiloj kaj kiel kontakti min"
+description = "Mi nomiĝas Salif Mehmed kaj ĉi tio estas mia persona retejo. Vidu liston de miaj kodaj projektoj kaj sociaj profiloj."
 generate_feeds = false
 build_search_index = false
 
 [languages.tr]
 title = "Salif'in web sitesi"
-description = "Benim adım Salif Mehmed ve bu benim kişisel web sitem. Projelerimi, sosyal profillerimi ve benimle nasıl iletişime geçebileceğinizi görün"
+description = "Benim adım Salif Mehmed ve bu benim kişisel web sitem. Projelerimin ve sosyal medya profillerimin listesine göz atın."
 generate_feeds = false
 build_search_index = false
 
