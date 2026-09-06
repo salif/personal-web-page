@@ -1,18 +1,4 @@
 [[project]]
-name = "Forgejo"
-desc = ""
-tags = ["bg"]
-links = [{ name = "weblate", url = "https://translate.codeberg.org/projects/forgejo/-/bg/#history" }]
-other = "7 gl le iz"
-
-[[project]]
-name = "Lemmy"
-desc = ""
-tags = ["bg"]
-links = [{ name = "weblate", url = "https://weblate.join-lemmy.org/projects/lemmy/-/bg/#history" }]
-other = "7 gl le iz"
-
-[[project]]
 name = "Photon"
 desc = ""
 tags = ["bg"]
@@ -20,10 +6,10 @@ links = [{ name = "weblate", url = "https://translate.codeberg.org/projects/phot
 other = "7 gl le iz"
 
 [[project]]
-name = "FlareApp"
+name = "Lemmy"
 desc = ""
 tags = ["bg"]
-links = [{ name = "crowdin", url = "https://crowdin.com/project/flareapp/activity-stream?lang=7" }]
+links = [{ name = "weblate", url = "https://weblate.join-lemmy.org/projects/lemmy/-/bg/#history" }]
 other = "7 gl le iz"
 
 [[project]]
@@ -62,10 +48,45 @@ links = [{ name = "weblate", url = "https://translate.codeberg.org/projects/keyo
 other = "7 gl le iz"
 
 [[project]]
+name = "FlareApp"
+desc = ""
+tags = ["bg"]
+links = [{ name = "crowdin", url = "https://crowdin.com/project/flareapp/activity-stream?lang=7" }]
+other = "7 gl le iz"
+
+[[project]]
+name = "Simple Translate"
+desc = ""
+tags = ["bg"]
+links = [{ name = "crowdin", url = "https://crowdin.com/project/simple-translate/activity-stream?lang=7" }]
+other = "7 gl le iz"
+
+[[project]]
 name = "LibreTranslate"
 desc = ""
 tags = ["bg"]
 links = [{ name = "weblate", url = "https://hosted.weblate.org/projects/libretranslate/-/bg/#history" }]
+other = "6 gl le ne"
+
+[[project]]
+name = "Forgejo"
+desc = ""
+tags = ["bg"]
+links = [{ name = "weblate", url = "https://translate.codeberg.org/projects/forgejo/-/bg/#history" }]
+other = "6 gl le ne"
+
+[[project]]
+name = "DankMaterialShell"
+desc = ""
+tags = ["bg"]
+links = [{ name = "github", url = "https://github.com/AvengeMedia/DankMaterialShell/commits/master/quickshell/translations/poexports/bg.json" }]
+other = "6 gl le ne"
+
+[[project]]
+name = "DankCalendar"
+desc = ""
+tags = ["bg"]
+links = [{ name = "github", url = "https://github.com/AvengeMedia/dankcalendar/commits/master/quickshell/translations/poexports/bg.json" }]
 other = "6 gl le ne"
 
 [[project]]

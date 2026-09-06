@@ -27,7 +27,7 @@ build_search_index = false
 title = "Salif'in web sitesi"
 description = "Benim adım Salif Mehmed ve bu benim kişisel web sitem. Projelerimin ve sosyal medya profillerimin listesine göz atın."
 generate_feeds = false
-build_search_index = false
+build_search_index = true
 
 [markdown]
 render_emoji = false
