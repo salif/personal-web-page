@@ -6,4 +6,4 @@ weight: 2
 
 Обичам да помагам на проекти с отворен код, като допринасям с преводи от английски на български в свободното си време.
 
-{{<projects path="contributions.toml" format="toml" page config />}}
+{{<projects path="contributions.toml" format="toml" />}}

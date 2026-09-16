@@ -93,16 +93,16 @@ url = "https://salif.eu/tr/"
 avatar_alt = "Avatarım: Linux pengueni seni izliyor... parlayan gözleriyle!"
 
 [extra.languages.en]
-locale = "en_US"
+locale = "en"
 
 [extra.languages.bg]
-locale = "bg_BG"
+locale = "bg"
 
 [extra.languages.eo]
 locale = "eo"
 
 [extra.languages.tr]
-locale = "tr_TR"
+locale = "tr"
 
 [extra.footer]
 since = 2024
