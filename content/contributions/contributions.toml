@@ -167,6 +167,13 @@ links = [{ name = "github", url = "https://github.com/mmistakes/minimal-mistakes
 other = "0 ng tr ne"
 
 [[project]]
+name = "Pagefind"
+desc = ""
+tags = ["bg"]
+links = [{ name = "github", url = "https://github.com/Pagefind/pagefind/commits/main/pagefind_ui/translations/bg.json" }]
+other = "0 ng tr ne"
+
+[[project]]
 name = "Iceshrimp"
 desc = ""
 tags = ["bg", "stopped"]
