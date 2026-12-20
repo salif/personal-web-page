@@ -16,7 +16,7 @@ other = "7 gl le iz"
 name = "Nicolium"
 desc = ""
 tags = ["bg"]
-links = [{ name = "weblate", url = "https://hosted.weblate.org/projects/pl-fe/-/bg/#history" }]
+links = [{ name = "weblate", url = "https://hosted.weblate.org/projects/nicolium/-/bg/#history" }]
 other = "7 gl le iz"
 
 [[project]]
@@ -41,17 +41,10 @@ links = [{ name = "weblate", url = "https://weblate.join-lemmy.org/projects/ibis
 other = "7 gl le iz"
 
 [[project]]
-name = "Keyoxide"
+name = "Discourse"
 desc = ""
 tags = ["bg"]
-links = [{ name = "weblate", url = "https://translate.codeberg.org/projects/keyoxide/-/bg/#history" }]
-other = "7 gl le iz"
-
-[[project]]
-name = "FlareApp"
-desc = ""
-tags = ["bg"]
-links = [{ name = "crowdin", url = "https://crowdin.com/project/flareapp/activity-stream?lang=7" }]
+links = [{ name = "crowdin", url = "https://discourse.crowdin.com/u/projects/4/activity?lang=7" }]
 other = "7 gl le iz"
 
 [[project]]
@@ -76,18 +69,25 @@ links = [{ name = "weblate", url = "https://translate.codeberg.org/projects/forg
 other = "6 gl le ne"
 
 [[project]]
-name = "DankMaterialShell"
+name = "Dux Shell"
 desc = ""
 tags = ["bg"]
-links = [{ name = "github", url = "https://github.com/AvengeMedia/DankMaterialShell/commits/master/quickshell/translations/poexports/bg.json" }]
+links = [{ name = "github", url = "https://github.com/duxlabs-dev/dux-shell/commits/master/quickshell/translations/poexports/bg.json" }]
 other = "6 gl le ne"
 
 [[project]]
-name = "DankCalendar"
+name = "Dux Calendar"
 desc = ""
 tags = ["bg"]
-links = [{ name = "github", url = "https://github.com/AvengeMedia/dankcalendar/commits/master/quickshell/translations/poexports/bg.json" }]
+links = [{ name = "github", url = "https://github.com/duxlabs-dev/dux-calendar/commits/master/quickshell/translations/poexports/bg.json" }]
 other = "6 gl le ne"
+
+[[project]]
+name = "GoatCounter"
+desc = ""
+tags = ["bg"]
+links = [{ name = "github", url = "https://github.com/arp242/goatcounter/commits/main/i18n/bg-BG.toml" }]
+other = "5 gl tr iz"
 
 [[project]]
 name = "giscus"
@@ -97,10 +97,10 @@ links = [{ name = "github", url = "https://github.com/giscus/giscus/commits/main
 other = "5 gl tr iz"
 
 [[project]]
-name = "GoatCounter"
+name = "sudo-rs"
 desc = ""
 tags = ["bg"]
-links = [{ name = "github", url = "https://github.com/arp242/goatcounter/commits/main/i18n/bg-BG.toml" }]
+links = [{ name = "github", url = "https://github.com/trifectatechfoundation/sudo-rs/commits/main/po/bg.po" }]
 other = "5 gl tr iz"
 
 [[project]]
@@ -111,25 +111,25 @@ links = [{ name = "github", url = "https://github.com/sddm/sddm/commits/develop/
 other = "5 gl tr iz"
 
 [[project]]
+name = "Keyoxide"
+desc = ""
+tags = ["bg"]
+links = [{ name = "weblate", url = "https://translate.codeberg.org/projects/keyoxide/-/bg/#history" }]
+other = "2 ng le ne"
+
+[[project]]
 name = "Element X"
 desc = ""
 tags = ["bg"]
 links = [{ name = "localazy", url = "https://localazy.com/p/element" }]
-other = "5 gl tr iz"
+other = "2 ng le ne"
 
 [[project]]
 name = "Element Web"
 desc = ""
 tags = ["bg"]
 links = [{ name = "localazy", url = "https://localazy.com/p/element-web" }]
-other = "5 gl tr iz"
-
-[[project]]
-name = "TOKIMEKI"
-desc = ""
-tags = ["bg"]
-links = [{ name = "github", url = "https://github.com/spuithori/tokimekibluesky/commits/master/src/lib/i18n/locales/bg.json" }]
-other = "4 gl tr ne"
+other = "2 ng le ne"
 
 [[project]]
 name = "Tusky"
@@ -151,6 +151,13 @@ desc = ""
 tags = ["bg"]
 links = [{ name = "github", url = "https://github.com/BDX-town/Mangane/commits/master/app/soapbox/locales/bg.json" }]
 other = "1 ng tr iz"
+
+[[project]]
+name = "TOKIMEKI"
+desc = ""
+tags = ["bg"]
+links = [{ name = "github", url = "https://github.com/spuithori/tokimekibluesky/commits/master/src/lib/i18n/locales/bg.json" }]
+other = "0 ng tr ne"
 
 [[project]]
 name = "PinkSea"

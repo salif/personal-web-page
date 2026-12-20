@@ -4,4 +4,4 @@ description: Списък на профилите ми
 weight: 3
 ---
 
-{{<my_profiles />}}
+{{<profiles />}}
